@@ -1,6 +1,15 @@
+---
+title: exp 7
+updated: 2025-12-02 13:07:28Z
+created: 2025-12-02 13:06:03Z
+latitude: 30.31649450
+longitude: 78.03219180
+altitude: 0.0000
+---
+
 ## Experiment 7: Shell Programming, Process and Scheduling
 
-### Name: Sidhaant Singh Jyrwa Roll no.: 590029111 Date: 2025-09-05     
+### Name: Sidhaant Singh Jyrwa, Roll No.: 590029111   Date: 2025-09-23
 
 ### Aim:
 
@@ -14,7 +23,7 @@
 * Access to process management commands (`ps`, `top`, `kill`, `jobs`, `fg`, `bg`).
 * Access to scheduling utilities (`cron`, `at`).
 
-### Theory
+## Theory
 
 Every program running in Linux is a process identified by a unique process ID (PID). Shell programming allows automation of tasks including spawning and controlling processes. Process management commands like `ps`, `top`, `kill`, `jobs`, `bg`, and `fg` let users monitor and control execution. Scheduling utilities such as `cron` (repeated tasks) and `at` (one-time tasks) allow tasks to run automatically at defined times. Combining scripting with scheduling is a core system administration skill.
 
@@ -37,7 +46,7 @@ w
 
 ### Output:
 
-![exp7_script](/.img/exp7_script.png)
+![6a64c5a08d65e705365a591cb2d71755.png](../_resources/6a64c5a08d65e705365a591cb2d71755.png)
 
 ---
 
@@ -50,7 +59,6 @@ Run a process in background and bring it to the foreground.
 ### Command(s):
 
 ```bash
-#!/bin/bash
 sleep 60 &
 jobs
 fg %1
@@ -58,7 +66,7 @@ fg %1
 
 ### Output:
 
-![exp7_bg_fg](/.img/exp7_bg_fg.png)
+![6e589ac72b5e2df8c846d39a5ab1a86f.png](../_resources/6e589ac72b5e2df8c846d39a5ab1a86f.png)
 
 ---
 
@@ -78,7 +86,7 @@ kill <pid>
 
 ### Output:
 
-![exp7_kill](/.img/exp7_kill.png)
+![66c63d6e1c344a4bbd1fc44d46177350.png](../_resources/66c63d6e1c344a4bbd1fc44d46177350.png)
 
 ---
 
@@ -97,7 +105,7 @@ top
 
 ### Output:
 
-![exp7_monitor](/.img/exp7_monitor.png)
+![357b354fcd17d7ac731fab7b7ae7f351.png](../_resources/357b354fcd17d7ac731fab7b7ae7f351.png)
 
 ---
 
@@ -111,18 +119,14 @@ Schedule a script to run every day at 7:00 AM using `cron`.
 
 ```bash
 crontab -e
-0 7 * * * /home/retr0/myscript.sh
+# Add the following line
+0 7 * * * /home/user/myscript.sh
 ```
 
 ### Output:
 
-![exp7_cron](/.img/exp7_cron.png)
-<!--
-### Output:
-<p align="center">
-<img src="/img/exp7_cron.png" width="900">
-</p>
--->
+![6fb0912f83ca6fb8d6f0e7e38eeb4742.png](../_resources/6fb0912f83ca6fb8d6f0e7e38eeb4742.png)
+
 ---
 
 ## Exercise 6: Using `at` for one-time scheduling
@@ -137,13 +141,11 @@ Schedule a script to run once at a specified time using `at`.
 echo "/home/user/myscript.sh" | at 08:30
 atq
 ```
-<!--
+
 ### Output:
 
-<p align="center">
-<img src="/img/exp7_at.png" width="900">
-</p>
--->
+![d1da4b555007c2ed8ce7370a99cb9059.png](../_resources/d1da4b555007c2ed8ce7370a99cb9059.png)
+
 ---
 
 ## Result

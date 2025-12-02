@@ -1,6 +1,16 @@
+---
+title: exp 5
+updated: 2025-12-02 10:30:40Z
+created: 2025-12-02 10:27:05Z
+latitude: 30.31649450
+longitude: 78.03219180
+altitude: 0.0000
+---
+
+
 ## Experiment [5]: [Shell Programming]
 
-### Name: Sidhaant Singh Jyrwa Roll no.: 590029111 Date: 2025-09-05
+### Name: Sidhaant Singh Jyrwa, Roll No.: 590029111 Date: 2025-10-05
 
 ### AIM:
 * [To Learn Basic Conditional Statements in Bash Scripting]
@@ -15,13 +25,13 @@
 
 ## Exercise 1: [Prime Number Check]
 
-### Task Statement:
+## Task Statement:
 * [To check if the number given by the user is a prime number or not.]
 
-### Explanation:
+## Explanation:
 * [using if else loop wap to check if the number is a prime number or not.]
 
-### Command(s):
+## Command(s):
 ```
 #!/bin/bash
 echo "Enter a number: "
@@ -46,20 +56,17 @@ fi
 ```
 
 ### Output:
-
-![prime.png](/.img/prime.png)
-
----
+![c58a181b82cfba8b4eb46a5b582a9c06.png](../_resources/c58a181b82cfba8b4eb46a5b582a9c06.png)
 
 ## Exercise 2: [Sum of Digits]
 
-### Task Statement:
+## Task Statement:
 * [Take input from user and give the sum of two digits.]
 
-### Explanation:
+## Explanation:
 * [This script will take input from user and will give the following output.]
 
-### Command(s):
+## Command(s):
 ```
 #!/bin/bash
 echo "Enter a number: "
@@ -77,20 +84,17 @@ echo "Sum of digits: $sum"
 ```
 
 ### Output:
-
-![sum.png](/.img/sum.png)
-
----
+![b5d9654fe4760ece661eb32919f8597e.png](../_resources/b5d9654fe4760ece661eb32919f8597e.png)
 
 ## Exercise 3: [Armstrong Numbers]
 
-### Task Statement:
-* [Take input user and give the sum of Armstrong number of n digits is a number equal to the sum of its digits raised to the power n. Example: 153 = 13 + 53 + 33]
+## Task Statement:
+* [Take input user and give the sum of Armstrong number of n digits is a number equal to the sum of its digits raised to the power n. Example: 153 = 1^3^ + 5^3^ + 3^3^ ]
 
-### Explanation:
+## Explanation:
 * [This script will tell if the number entered by the user is an armstrong number or not.]
 
-### Command(s):
+## Command(s):
 ```
 #!/bin/bash
 echo "Enter a number: "
@@ -115,10 +119,7 @@ fi
 ```
 
 ### Output:
-
-![armstrong.png](/.img/armstrong.png)
-
----
+![902fc11397da03a8bc3a07f80936aa7b.png](../_resources/902fc11397da03a8bc3a07f80936aa7b.png)
 
 ## Result:
 * The Exercises were successfully completed for Basic Shell Scripting.

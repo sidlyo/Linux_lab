@@ -1,6 +1,15 @@
-## Experiment 8: Shell Programming
+---
+title: exp 8
+updated: 2025-12-02 13:09:14Z
+created: 2025-12-02 13:07:49Z
+latitude: 30.31649450
+longitude: 78.03219180
+altitude: 0.0000
+---
 
-### Name: Sidhaant Singh Jyrwa Roll no.: 590029111 Date: 2025-09-05
+## Experiment 8: Shell Programming (Continued)
+
+### Name: Sidhaant Singh Jyrwa, Roll No.: 590029111  Date: 2025-09-23
 
 ### Aim:
 
@@ -44,7 +53,7 @@ fi
 
 ### Output:
 
-![exp8_ifelse.png](/.img/exp8_ifelse.png)
+![15fd45b5070e9940a163c711e0d7f92a.png](../_resources/15fd45b5070e9940a163c711e0d7f92a.png)
 
 ---
 
@@ -73,7 +82,7 @@ esac
 
 ### Output:
 
-![exp8_case.png](/.img/exp8_case.png)
+![49118db56a7f405008e81098014e7c83.png](../_resources/49118db56a7f405008e81098014e7c83.png)
 
 ---
 
@@ -102,7 +111,7 @@ done
 
 ### Output:
 
-![exp8_args.png](/.img/exp8_args.png)
+![0f0ef6bf89a5595f62564da674087c41.png](../_resources/0f0ef6bf89a5595f62564da674087c41.png)
 
 ---
 
@@ -134,7 +143,7 @@ fi
 
 ### Output:
 
-![exp8_leapyear.png](/.img/exp8_leapyear.png)
+![ddb021120ee9b25882b43bd7d9fec40a.png](../_resources/ddb021120ee9b25882b43bd7d9fec40a.png)
 
 ---
 

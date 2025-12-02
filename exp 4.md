@@ -1,5 +1,14 @@
+---
+title: exp 4
+updated: 2025-12-02 10:26:33Z
+created: 2025-12-02 10:23:28Z
+latitude: 30.31649450
+longitude: 78.03219180
+altitude: 0.0000
+---
+
 ## Experiment [4]: [Bash Scripting]
-### Name: Sidhaant Singh Jyrwa Roll no.: 590029111 Date: 2025-09-05
+### Name: Sidhaant Singh Jyrwa, Roll No.: 590029111, Date: 2025-09-04
 ### AIM: 
 * [To Learn Basics of Bash Scripting.]
 
@@ -23,12 +32,11 @@
 ```
 #!/bin/bash
 echo "Hello, World!"
+
 ```
 
 #### Output:
-<p align="center">
-<img align="center" src="img/4ex1.png" width="900">
-</p>
+![7f5150029d667d3a541f6349a1545738.png](../_resources/7f5150029d667d3a541f6349a1545738.png)
 
 ## Exercise 2: [Personalized Greeting Script]
 
@@ -41,15 +49,14 @@ echo "Hello, World!"
 ## Command(s):
 ```
 #!/bin/bash
-echo "Enter your name: "
-read name     # 'read' takes user input
+echo "What is your name?"
+read name
 echo "Hello, $name! Welcome to Shell Scripting."
-```
+
+``` 
 
 ## Output:
-<p align="center">
-<img align="center" src="img/4ex2.png" width="900">
-</p>
+![3802c1d02ca3452f58ee4ee5fd75ba2e.png](../_resources/3802c1d02ca3452f58ee4ee5fd75ba2e.png)
 
 ## Exercise 3: [Arithmetic Operations in Shell Scripting]
 
@@ -58,6 +65,7 @@ echo "Hello, $name! Welcome to Shell Scripting."
 
 ## Command(s):
 ```
+
 #!/bin/bash
 echo "Enter first number: "
 read num1
@@ -68,46 +76,36 @@ echo "Addition: $((num1 + num2))"
 echo "Subtraction: $((num1 - num2))"
 echo "Multiplication: $((num1 * num2))"
 echo "Division: $((num1 / num2))"
+
 ```
 
 ## Output:
-<p align="center">
-<img align="center" src="img/4ex3.png" width="900">
-</p>
+![1d981c53a05c59318488bd025c5aea47.png](../_resources/1d981c53a05c59318488bd025c5aea47.png)
 
 ## Exercise 4:
 * [Voting Eligibility]
 
 ## Task Statement:
-* [Using if else loop check if the user is eligible to vote or not.]
+* [Using Conditionals in Shell script ]
 
 ## Command(s):
 ```
 #!/bin/bash
-echo "Enter your age: "
+echo "What is your age?"
 read age
+if [ $age -ge 18 ]; then
+    
+    echo "You are eligible to vote!"
+    
+else 
+    echo "You are not eligible to vote!"
 
-if [ $age -ge 18 ]
-then
-    echo "You are eligible to vote."
-else
-    echo "Sorry, you are not eligible to vote."
 fi
+
 ```
 
 ## Output:
-<p align="center">
-<img align="center" src="img/4ex4.png" width="900">
-</p>
+![f8ab4ab695cc1367ae7a316b51b68344.png](../_resources/f8ab4ab695cc1367ae7a316b51b68344.png)
 
 ## Result
-* The Exercises were successfully completed for Basic Shell Scripting.
-
-## Challenges Faced & Learning Outcomes
-* Challenge 1: [it wasn't that hard.]
-
-## Learning: [What new concept or command did you learn?]
-
-
-## Conclusion
-* [This was somewhat of a practice on how to use bash scripts.]
+* The Exercises were successfully completed for Basic Shell Scripting

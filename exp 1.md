@@ -1,17 +1,24 @@
+---
+title: exp 1
+updated: 2025-12-02 10:09:38Z
+created: 2025-12-02 10:05:30Z
+latitude: 29.75240130
+longitude: 78.52690270
+altitude: 0.0000
+---
+
 ## Experiment [1]: Install WSL, virtualbox, create virtual machine with linux os like ubuntu, linuxmint, or debian
 
-### Name: Sidhaant Singh Jyrwa Roll no.: 590029111 Date: 2025-09-05
+### Name: Sidhaant Singh Jyrwa, Roll No.: 590029111, Date: 2025-11-30
 
 ### AIM:
 * [To install wsl, create virtual machine with linux distros like ubuntu, debian, etc]
 
 ### Requirements:
-* A Windows system with administrative privileges.
-* Internet connection.
-* Installation files for WSL, VirtualBox, and a Linux distribution ISO.
+* []
 
 ### Theory:
-* WSL enables running Linux distributions directly on Windows without a virtual machine. VirtualBox is a virtualization software that allows creating and running multiple operating systems on a single machine. Creating a VM with Linux OS (Ubuntu, Mint, Debian) helps understand OS installation steps and provides a sandbox environment for Linux practice.
+* []
 
 ## Procedure & Observations
 
@@ -85,9 +92,6 @@ wsl --install Ubuntu
 * Run the downloaded `.exe` file.
 * Follow the installation wizard. You can accept all default settings. It's safe to install all features (network interfaces, etc).
 * You will likely get a warning about installing device software. Click "Install" to proceed.
-
-## Output
-![](/.img/wsl.png)
 
 ## Step 2: (Optional) Install the Microsoft Visual C++ Redistributable
 

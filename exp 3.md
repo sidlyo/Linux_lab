@@ -1,6 +1,15 @@
+---
+title: exp 3
+updated: 2025-12-02 10:23:19Z
+created: 2025-12-02 10:20:49Z
+latitude: 30.31649450
+longitude: 78.03219180
+altitude: 0.0000
+---
+
 ## Experiment 3: Linux File Manipulation and System Manipulation I
 
-### Name: Sidhaant Singh Jyrwa Roll no.: 590029111 Date: 2025-09-05
+### Name: Sidhaant Singh Jyrwa, Roll No.: 590029111 Date: 2025-09-23
 
 ### Aim:
 
@@ -38,9 +47,7 @@ touch -t 202401151430 dated_file.txt
 
 ### Output:
 
-<p align="center">
-<img src="img/3ex1.png" width="900">
-</p>
+![f88d94633a61af6e265fe4fc5cf5acd0.png](../_resources/f88d94633a61af6e265fe4fc5cf5acd0.png)
 
 ---
 
@@ -61,9 +68,7 @@ rm -r old_directory/
 
 ### Output:
 
-<p align="center">
-<img src="img/3ex2.png" width="900">
-</p>
+![c5c66cdd9cb219af447bc2db9c4aefb2.png](../_resources/c5c66cdd9cb219af447bc2db9c4aefb2.png)
 
 ---
 
@@ -85,9 +90,7 @@ tail -f /var/log/syslog
 
 ### Output:
 
-<p align="center">
-<img src="img/3ex3.png" width="900">
-</p>
+![269822ff1ecff909a5b1e1a628f65885.png](../_resources/269822ff1ecff909a5b1e1a628f65885.png)
 
 ---
 
@@ -109,9 +112,7 @@ chgrp developers project.txt
 
 ### Output:
 
-<p align="center">
-<img src="img/3ex4.png" width="900">
-</p>
+![1ff93cce9e9cb1f899f952106afd74d0.png](../_resources/1ff93cce9e9cb1f899f952106afd74d0.png)
 
 ---
 
@@ -132,9 +133,7 @@ find /tmp -type f -empty -delete
 
 ### Output:
 
-<p align="center">
-<img src="img/3ex5.png" width="900">
-</p>
+![18fb4eff0454323a56be963d3e339d50.png](../_resources/18fb4eff0454323a56be963d3e339d50.png)
 
 ---
 
@@ -155,9 +154,7 @@ grep -n "TODO" *.txt
 
 ### Output:
 
-<p align="center">
-<img src="img/3ex6.png" width="900">
-</p>
+![da7389bcda095a76164c60204ac9934a.png](../_resources/da7389bcda095a76164c60204ac9934a.png)
 
 ---
 
@@ -178,9 +175,7 @@ gunzip largefile.txt.gz
 
 ### Output:
 
-<p align="center">
-<img src="img/3ex7.png" width="900">
-</p>
+![1e3749d4b2b53995a693a64079fa366c.png](../_resources/1e3749d4b2b53995a693a64079fa366c.png)
 
 ---
 
@@ -201,9 +196,7 @@ ls -li original.txt hardlink.txt symlink.txt
 
 ### Output:
 
-<p align="center">
-<img src="img/3ex8.png" width="900">
-</p>
+![eb2826dcabb2a353c0e53b761fe1989a.png](../_resources/eb2826dcabb2a353c0e53b761fe1989a.png)
 
 ---
 

@@ -1,150 +1,26 @@
-## Experiment 2: Linux File Systems, Permissions, and Essential Commands
+---
+title: exp 2
+updated: 2025-12-02 10:20:46Z
+created: 2025-12-02 10:09:51Z
+latitude: 29.75240130
+longitude: 78.52690270
+altitude: 0.0000
+---
 
-### Name: Sidhaant Singh Jyrwa Roll no.: 590029111 Date: 2025-09-05
 
-### Aim: 
+## Experiment [2]: [Linux file systems permissions and essential commands]
 
-* To understand Linux file system structure, file permissions, and basic essential commands.
-* To learn how to manipulate file access permissions using commands like `ls`, `chmod`, and `umask`.
+### Name: Sidhaant Singh Jyrwa, Roll No.: 590029111 Date: 2025-17-05
 
-### Requirements
+### AIM:
+* [To Learn linux file systems permissions and essential commands]
 
-* A Linux machine (Ubuntu, Fedora, or similar) with bash shell.
-* Basic user privileges to create, modify, and delete files.
-
-## Theory
-
-Linux organizes files into a hierarchical directory structure starting from the root `/`. Every file and directory has associated permissions that define who can read, write, or execute them. Permissions are categorized for the **owner**, **group**, and **others**. Essential commands like `ls`, `pwd`, `cd`, `mkdir`, `chmod`, and `umask` allow navigation and permission management within the file system.
+### Requirements:
+* [Any Linux Distro, any kind of text editor (vs code, vim, notepad, nano, etc,]
+### Theory:
+* [Basic Linux file systems permissions and essential commands]
 
 ## Procedure & Observations
-
-## Exercise 1: Explore Linux File System
-
-### Task Statement:
-
-Navigate through the Linux file system and list important directories such as `/bin`, `/etc`, `/home`, `/var`, `/tmp` and understand their purpose.
-
-### Explanation:
-
-I used the `ls` command to explore the root directory and subdirectories. Each directory has a special purpose, such as `/bin` for binaries, `/etc` for configuration files, `/home` for user data, `/var` for logs, and `/tmp` for temporary files.
-
-### Command(s):
-
-```bash
-ls /
-ls /bin
-ls /etc
-ls /home
-ls /var
-ls /tmp
-```
-
-### Output:
-
-<p align="center">
-<img align="center" src="img/2exp1.png" width="900">
-</p>
-
----
-
-## Exercise 2: Understanding File Permissions
-
-### Task Statement:
-
-Check and understand the permissions of files using `ls -l` command.
-
-### Explanation:
-
-The `ls -l` command shows file details including permissions, owner, group, size, and modification date. Permissions are represented in 10 characters: the first indicates file type, and the next nine represent read (r), write (w), and execute (x) permissions for owner, group, and others.
-
-### Command(s):
-
-```bash
-ls -l
-```
-
-### Output:
-
-<p align="center">
-<img align="center" src="img/2exp2.png" width="900">
-</p>
-
----
-
-## Exercise 3: Changing Permissions with `chmod`
-
-### Task Statement:
-
-Use the `chmod` command to change file permissions.
-
-### Explanation:
-
-The `chmod` command modifies file permissions either symbolically (e.g., `u+x`) or numerically (e.g., `755`). For example, `chmod 755 file1` grants read, write, and execute to the owner, and read and execute to group and others.
-
-### Command(s):
-
-```bash
-chmod 755 file1
-ls -l file1
-chmod u-w file1
-ls -l file1
-```
-
-### Output:
-
-<p align="center">
-<img align="center" src="img/2exp3.png" width="900">
-</p>
-
----
-
-## Exercise 4: Default Permissions with `umask`
-
-### Task Statement:
-
-Understand the concept of default permissions using the `umask` command.
-
-### Explanation:
-
-The `umask` value determines the default permission bits removed when a new file or directory is created. For example, a `umask` of `022` results in files with `644` permissions and directories with `755` permissions.
-
-### Command(s):
-
-```bash
-umask
-umask 022
-touch newfile
-ls -l newfile
-```
-
-### Output:
-
-<p align="center">
-<img align="center" src="img/2exp4.png" width="900">
-</p>
-
----
-
-## Result
-
-* The Linux file system hierarchy was explored successfully.
-* File permissions were checked, modified, and understood using `ls -l`, `chmod`, and `umask`.
-* The experiment helped in learning how Linux controls access to files and directories.
-
-## Challenges Faced & Learning Outcomes
-
-* Challenge 1: Remembering symbolic vs numeric modes in `chmod`. Fixed by practicing with examples.
-* Challenge 2: Understanding the `umask` calculation. Overcame by revising the subtraction method.
-
-### Learning:
-
-* Learned how to navigate Linux file systems.
-* Understood file permissions and their significance.
-* Learned how to use `chmod` and `umask` effectively.
-
-## Conclusion
-
-The experiment demonstrated Linux file system organization, permissions, and essential commands. It highlighted the importance of access control and provided hands-on experience in managing file permissions, which is a key skill for Linux system administration.
 
 ## TASK 1: [Directory Navigation]
 
@@ -155,17 +31,15 @@ The experiment demonstrated Linux file system organization, permissions, and ess
 * [ Use mkdir to create the wanted directory we can use cd to navigate and use pwd to show current path ]
 
 ## Command(s):
-''' 
+```
 mkdir test_project
 cd test_project 
 mkdir docs scripts data
 cd scripts 
 pwd
-'''
+```
 ### Output:
-<p align="center">
-<img align="center" src="img\t1.png" width="900">
-</p>
+![62a7592be807f2874ffa31f0913878cf.png](../_resources/62a7592be807f2874ffa31f0913878cf.png)
 
 ## TASK 2: [FIle Creation and Content]
 
@@ -187,9 +61,7 @@ cat readme.txt
 ```
 
 ### Output:
-<p align="center">
-<img align="center" src="img/t2.png" width="900">
-</p>
+![ecdf1894a40c65890103561eb01d0c21.png](../_resources/ecdf1894a40c65890103561eb01d0c21.png)
 
 
 ## TASK 3: [FIle Operations]
@@ -208,9 +80,7 @@ cp readme.txt data/project_info.txt
 ```
 
 ### Output:
-<p align="center">
-<img align="center" src="img/t3.png" width="900">
-</p>
+![319aabef07000ca9ac1f863326be3aff.png](../_resources/319aabef07000ca9ac1f863326be3aff.png)
 
 
 ## TASK 4: [FIle Permissions]
@@ -230,9 +100,7 @@ chmod u+x backup.sh
 ```
 
 ### Output:
-<p align="center">
-<img align="center" src="img/t4.png" width="900">
-</p>
+![dea646b66900e54ce7ba527d410ccff2.png](../_resources/dea646b66900e54ce7ba527d410ccff2.png)
 
 ## TASK 5: [FIle Viewing]
 
@@ -252,9 +120,7 @@ grep "1"
 ```
 
 ### Output:
-<p align="center">
-<img align="center" src="img/t5.png" width="900">
-</p>
+![ce3f8ac5f47818907959458c4da49afa.png](../_resources/ce3f8ac5f47818907959458c4da49afa.png)
 
 
 ## TASK 6: [Text Editing]
@@ -283,9 +149,7 @@ cat config.txt
 
 
 ### Output:
-<p align="center">
-<img align="center" src="img/t6.png" width="900">
-</p>
+![0c90fd021b7a60fc31c8b01cd4b42f82.png](../_resources/0c90fd021b7a60fc31c8b01cd4b42f82.png)
 
 
 ## TASK 7: [System Information]
@@ -313,9 +177,7 @@ df -h >> system_info.txt
 ```
 
 ### Output:
-<p align="center">
-<img align="center" src="img/t7.png" width="900">
-</p>
+![e44562702d486c9bc8f2d87b1af81994.png](../_resources/e44562702d486c9bc8f2d87b1af81994.png)
 
 ## TASK 8: [File Organisation]
 
@@ -333,9 +195,7 @@ cp test_project/data/project_info.txt    test_project/docs/notes.txt    test_pro
 ```
 
 ### Output:
-<p align="center">
-<img align="center" src="img/t8.png" width="900">
-</p>
+![9d0543c8cb0bd9eb55dd39b384e525aa.png](../_resources/9d0543c8cb0bd9eb55dd39b384e525aa.png)
 
 
 ## TASK 9: [Process and History]
@@ -353,9 +213,7 @@ history 10
 ```
 
 ### Output:
-<p align="center">
-<img align="center" src="img/t9.png" width="900">
-</p>
+![f9b2fe404d7784ef0c2ce410d36b088e.png](../_resources/f9b2fe404d7784ef0c2ce410d36b088e.png)
 
 ## TASK 10: [Comprehensive Cleanup]
 
@@ -379,32 +237,12 @@ find . -type d | wc -l >> summary.txt
 ```
 
 ### Output:
-<p align="center">
-<img align="center" src="img/t10.png" width="900">
-</p>
+![d2243a46c78be8d6e5990ea571b28a86.png](../_resources/d2243a46c78be8d6e5990ea571b28a86.png)
 
 
-## Result
 
-* Successfully created, copied, moved, and deleted files.
-* Practiced viewing file contents and monitoring logs.
-* Explored file permissions and ownership management.
-* Used `find` and `grep` to locate and filter data.
-* Created archives and compressed files.
-* Demonstrated both hard and symbolic links.
 
-## Challenges Faced & Learning Outcomes
 
-* Challenge 1: Accidentally deleted files with `rm` without `-i`. Learned to use `rm -i` for safety.
-* Challenge 2: Remembering numeric vs symbolic permissions in `chmod`. Fixed through repeated practice.
 
-### Learning:
 
-* Gained practical skills with file manipulation and permission commands.
-* Learned how to efficiently search files and patterns in Linux.
-* Understood how to archive and compress files for better storage management.
-* Understood differences between hard and symbolic links.
 
-## Conclusion
-
-This experiment provided hands-on experience with core Linux file management, permissions, searching, archiving, and linking. These are foundational skills for effective Linux system administration and daily usage.
